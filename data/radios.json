@@ -1,0 +1,395 @@
+{
+    "fuente":  "docs/sanmartin_38_radios_serial_imei_sim.pdf",
+    "pdf_sha256":  "1B2C46B9849AE192AD6DDE2888CF5D9884488637B45CEE35C7568BC44ADD36FD",
+    "generado":  "2026-11-03",
+    "empresa":  "SEGURIDAD SAN MARTIN LTDA (SMARTN)",
+    "total":  38,
+    "campos":  {
+                   "serial_etiqueta":  "del PDF",
+                   "serial_adb":  "se llena al conectar cada celular",
+                   "imei":  "del PDF; confirmar por adb",
+                   "sim_iccid":  "del PDF; confirmar por adb"
+               },
+    "radios":  [
+                   {
+                       "n":  1,
+                       "serial_etiqueta":  "25N22A0316",
+                       "serial_adb":  "cb52d27a",
+                       "imei":  "865418052180187",
+                       "sim_iccid":  "8957287071300004858",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  2,
+                       "serial_etiqueta":  "25N22A0352",
+                       "serial_adb":  "cb41d24e",
+                       "imei":  "865418052180344",
+                       "sim_iccid":  "8957287071300004874",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  3,
+                       "serial_etiqueta":  "25N22A0354",
+                       "serial_adb":  "cb3dd2f3",
+                       "imei":  "865418052180369",
+                       "sim_iccid":  "8957287071300034780",
+                       "lote":  1,
+                       "nota":  "SIM de otro rango (...0034780): verificar que conecte; si no, cambiarla por una sobrante del lote 2 (...2673 a ...2694, ...2698, ...2699)",
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  4,
+                       "serial_etiqueta":  "25N22A0318",
+                       "serial_adb":  "cb3dd3e0",
+                       "imei":  "865418052180203",
+                       "sim_iccid":  "8957287071300004882",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  5,
+                       "serial_etiqueta":  "25N22A0216",
+                       "serial_adb":  "cb4bd325",
+                       "imei":  "865418052180583",
+                       "sim_iccid":  "8957287071300004890",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  6,
+                       "serial_etiqueta":  "25N22A0304",
+                       "serial_adb":  "82ead2d4",
+                       "imei":  "865418052180062",
+                       "sim_iccid":  "8957287071300004908",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  7,
+                       "serial_etiqueta":  "25N22A0246",
+                       "serial_adb":  "cb46d250",
+                       "imei":  "865418052181086",
+                       "sim_iccid":  "8957287071300004916",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  8,
+                       "serial_etiqueta":  "25N22A0218",
+                       "serial_adb":  "925ad3e7",
+                       "imei":  "865418052180609",
+                       "sim_iccid":  "8957287071300004585",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  9,
+                       "serial_etiqueta":  "25N22A0243",
+                       "serial_adb":  "cb39d3bf",
+                       "imei":  "865418052181052",
+                       "sim_iccid":  "8957287071300004924",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  10,
+                       "serial_etiqueta":  "25N22A0251",
+                       "serial_adb":  "cb46d257",
+                       "imei":  "865418052181136",
+                       "sim_iccid":  "8957287071300004569",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  11,
+                       "serial_etiqueta":  "25N22A0242",
+                       "serial_adb":  "cb46d25f",
+                       "imei":  "865418052181045",
+                       "sim_iccid":  "8957287071300004577",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  12,
+                       "serial_etiqueta":  "25N22A0215",
+                       "serial_adb":  "82ead229",
+                       "imei":  "865418052180575",
+                       "sim_iccid":  "8957287071300004700",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  13,
+                       "serial_etiqueta":  "25N22A0244",
+                       "serial_adb":  "cb41d259",
+                       "imei":  "865418052181060",
+                       "sim_iccid":  "8957287071300004932",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  14,
+                       "serial_etiqueta":  "25N22A0248",
+                       "serial_adb":  "cb4ad3e6",
+                       "imei":  "865418052181102",
+                       "sim_iccid":  "8957287071300004601",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  15,
+                       "serial_etiqueta":  "25N22A0250",
+                       "serial_adb":  "cb3dd2b1",
+                       "imei":  "865418052181128",
+                       "sim_iccid":  "8957287071300004593",
+                       "lote":  1,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  16,
+                       "serial_etiqueta":  "25N22A0311",
+                       "serial_adb":  "82ebd3f3",
+                       "imei":  "865418052180138",
+                       "sim_iccid":  "8957287071600026502",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  17,
+                       "serial_etiqueta":  "25N22A0313",
+                       "serial_adb":  "cb3dd280",
+                       "imei":  "865418052180153",
+                       "sim_iccid":  "8957287071600026510",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  18,
+                       "serial_etiqueta":  "25N22A0312",
+                       "serial_adb":  "82ead3d6",
+                       "imei":  "865418052180146",
+                       "sim_iccid":  "8957287071600026528",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  19,
+                       "serial_etiqueta":  "25N22A0307",
+                       "serial_adb":  "cb46d3cf",
+                       "imei":  "865418052180096",
+                       "sim_iccid":  "8957287071600026536",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  20,
+                       "serial_etiqueta":  "25N22A0267",
+                       "serial_adb":  "cb46d239",
+                       "imei":  "865418052180690",
+                       "sim_iccid":  "8957287071600026544",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  21,
+                       "serial_etiqueta":  "25N22A0291",
+                       "serial_adb":  "cb41d2a1",
+                       "imei":  "865418052179734",
+                       "sim_iccid":  "8957287071600026551",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  22,
+                       "serial_etiqueta":  "25N22A0226",
+                       "serial_adb":  "cb4bd32d",
+                       "imei":  "865418052180880",
+                       "sim_iccid":  "8957287071600026569",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  23,
+                       "serial_etiqueta":  "25N22A0272",
+                       "serial_adb":  "cb4ed252",
+                       "imei":  "865418052180740",
+                       "sim_iccid":  "8957287071600026577",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  24,
+                       "serial_etiqueta":  "25N22A0278",
+                       "serial_adb":  "cb39d3fb",
+                       "imei":  "865418052180807",
+                       "sim_iccid":  "8957287071600026585",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  25,
+                       "serial_etiqueta":  "25N22A0280",
+                       "serial_adb":  "cb48d33a",
+                       "imei":  "865418052180823",
+                       "sim_iccid":  "8957287071600026593",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  26,
+                       "serial_etiqueta":  "25N22A0286",
+                       "serial_adb":  "cb41d358",
+                       "imei":  "865418052179684",
+                       "sim_iccid":  "8957287071600026601",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  27,
+                       "serial_etiqueta":  "25N22A0284",
+                       "serial_adb":  "cb3dd2ba",
+                       "imei":  "865418052179668",
+                       "sim_iccid":  "8957287071600026619",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  28,
+                       "serial_etiqueta":  "25N22A0366",
+                       "serial_adb":  "cb41d233",
+                       "imei":  "865418052181284",
+                       "sim_iccid":  "8957287071600026627",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  29,
+                       "serial_etiqueta":  "25N22A0365",
+                       "serial_adb":  "cb3dd2ab",
+                       "imei":  "865418052181276",
+                       "sim_iccid":  "8957287071600026635",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  30,
+                       "serial_etiqueta":  "25N22A0376",
+                       "serial_adb":  "cb41d23f",
+                       "imei":  "865418052181383",
+                       "sim_iccid":  "8957287071600026643",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  31,
+                       "serial_etiqueta":  "25N22A0353",
+                       "serial_adb":  "cb4bd305",
+                       "imei":  "865418052180351",
+                       "sim_iccid":  "8957287071600026650",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  32,
+                       "serial_etiqueta":  "25N22A0358",
+                       "serial_adb":  "cb3dd30d",
+                       "imei":  "865418052180401",
+                       "sim_iccid":  "8957287071600026668",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  33,
+                       "serial_etiqueta":  "25N22A0343",
+                       "serial_adb":  "cb39d262",
+                       "imei":  "865418052180252",
+                       "sim_iccid":  "8957287071600026676",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  34,
+                       "serial_etiqueta":  "25N22A0357",
+                       "serial_adb":  "cb4ad36b",
+                       "imei":  "865418052180393",
+                       "sim_iccid":  "8957287071600026684",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  35,
+                       "serial_etiqueta":  "25N22A0245",
+                       "serial_adb":  "cb3dd2d2",
+                       "imei":  "865418052181078",
+                       "sim_iccid":  "8957287071600026692",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  36,
+                       "serial_etiqueta":  "25N22A0230",
+                       "serial_adb":  "cb4bd349",
+                       "imei":  "865418052180922",
+                       "sim_iccid":  "8957287071600026700",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  37,
+                       "serial_etiqueta":  "25N22A0229",
+                       "serial_adb":  "cb39d3b1",
+                       "imei":  "865418052180914",
+                       "sim_iccid":  "8957287071600026718",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   },
+                   {
+                       "n":  38,
+                       "serial_etiqueta":  "25N22A0239",
+                       "serial_adb":  "cb41d2b0",
+                       "imei":  "865418052181011",
+                       "sim_iccid":  "8957287071600026726",
+                       "lote":  2,
+                       "nota":  null,
+                       "verificado_adb":  true
+                   }
+               ]
+}

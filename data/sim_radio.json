@@ -1,0 +1,505 @@
+﻿{
+    "fuente":  [
+                   "sanmartin_parejas_sim_radio.pdf",
+                   "sanmartin_parejas_sim_radio_lote2.pdf"
+               ],
+    "generado":  "2026-11-03",
+    "total":  38,
+    "equipos":  [
+                    {
+                        "n":  1,
+                        "lote":  1,
+                        "serial":  "25N22A0316",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004858",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "1"
+                    },
+                    {
+                        "n":  2,
+                        "lote":  1,
+                        "serial":  "25N22A0352",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004874",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "2"
+                    },
+                    {
+                        "n":  3,
+                        "lote":  1,
+                        "serial":  "25N22A0354",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300034780",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null,
+                                          "marca_asterisco":  "*"
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia) | Fila marcada con asterisco en el PDF: \"La SIM #3 es de otro rango (...003478) que las demas (...000456 a ...000493). Hay que verificar que sea del mismo lote y del mismo plan.\"",
+                        "num_pdf":  "3"
+                    },
+                    {
+                        "n":  4,
+                        "lote":  1,
+                        "serial":  "25N22A0318",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004882",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "4"
+                    },
+                    {
+                        "n":  5,
+                        "lote":  1,
+                        "serial":  "25N22A0216",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004890",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "5"
+                    },
+                    {
+                        "n":  6,
+                        "lote":  1,
+                        "serial":  "25N22A0304",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004908",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "6"
+                    },
+                    {
+                        "n":  7,
+                        "lote":  1,
+                        "serial":  "25N22A0246",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004916",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "7"
+                    },
+                    {
+                        "n":  8,
+                        "lote":  1,
+                        "serial":  "25N22A0218",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004585",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "8"
+                    },
+                    {
+                        "n":  9,
+                        "lote":  1,
+                        "serial":  "25N22A0243",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004924",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "9"
+                    },
+                    {
+                        "n":  10,
+                        "lote":  1,
+                        "serial":  "25N22A0251",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004569",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "10"
+                    },
+                    {
+                        "n":  11,
+                        "lote":  1,
+                        "serial":  "25N22A0242",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004577",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "11"
+                    },
+                    {
+                        "n":  12,
+                        "lote":  1,
+                        "serial":  "25N22A0215",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004700",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "12"
+                    },
+                    {
+                        "n":  13,
+                        "lote":  1,
+                        "serial":  "25N22A0244",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004932",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "13"
+                    },
+                    {
+                        "n":  14,
+                        "lote":  1,
+                        "serial":  "25N22A0248",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004601",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "14"
+                    },
+                    {
+                        "n":  15,
+                        "lote":  1,
+                        "serial":  "25N22A0250",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071300004593",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "15"
+                    },
+                    {
+                        "n":  16,
+                        "lote":  2,
+                        "serial":  "25N22A0311",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026502",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "16"
+                    },
+                    {
+                        "n":  17,
+                        "lote":  2,
+                        "serial":  "25N22A0313",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026510",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "17"
+                    },
+                    {
+                        "n":  18,
+                        "lote":  2,
+                        "serial":  "25N22A0312",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026528",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "18"
+                    },
+                    {
+                        "n":  19,
+                        "lote":  2,
+                        "serial":  "25N22A0307",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026536",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "19"
+                    },
+                    {
+                        "n":  20,
+                        "lote":  2,
+                        "serial":  "25N22A0267",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026544",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "20"
+                    },
+                    {
+                        "n":  21,
+                        "lote":  2,
+                        "serial":  "25N22A0291",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026551",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "21"
+                    },
+                    {
+                        "n":  22,
+                        "lote":  2,
+                        "serial":  "25N22A0226",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026569",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "22"
+                    },
+                    {
+                        "n":  23,
+                        "lote":  2,
+                        "serial":  "25N22A0272",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026577",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "23"
+                    },
+                    {
+                        "n":  24,
+                        "lote":  2,
+                        "serial":  "25N22A0278",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026585",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "24"
+                    },
+                    {
+                        "n":  25,
+                        "lote":  2,
+                        "serial":  "25N22A0280",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026593",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "25"
+                    },
+                    {
+                        "n":  26,
+                        "lote":  2,
+                        "serial":  "25N22A0286",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026601",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "26"
+                    },
+                    {
+                        "n":  27,
+                        "lote":  2,
+                        "serial":  "25N22A0284",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026619",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "27"
+                    },
+                    {
+                        "n":  28,
+                        "lote":  2,
+                        "serial":  "25N22A0366",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026627",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "28"
+                    },
+                    {
+                        "n":  29,
+                        "lote":  2,
+                        "serial":  "25N22A0365",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026635",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "29"
+                    },
+                    {
+                        "n":  30,
+                        "lote":  2,
+                        "serial":  "25N22A0376",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026643",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "30"
+                    },
+                    {
+                        "n":  31,
+                        "lote":  2,
+                        "serial":  "25N22A0353",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026650",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "31"
+                    },
+                    {
+                        "n":  32,
+                        "lote":  2,
+                        "serial":  "25N22A0358",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026668",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "32"
+                    },
+                    {
+                        "n":  33,
+                        "lote":  2,
+                        "serial":  "25N22A0343",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026676",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "33"
+                    },
+                    {
+                        "n":  34,
+                        "lote":  2,
+                        "serial":  "25N22A0357",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026684",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "34"
+                    },
+                    {
+                        "n":  35,
+                        "lote":  2,
+                        "serial":  "25N22A0245",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026692",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "35"
+                    },
+                    {
+                        "n":  36,
+                        "lote":  2,
+                        "serial":  "25N22A0230",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026700",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "36"
+                    },
+                    {
+                        "n":  37,
+                        "lote":  2,
+                        "serial":  "25N22A0229",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026718",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "37"
+                    },
+                    {
+                        "n":  38,
+                        "lote":  2,
+                        "serial":  "25N22A0239",
+                        "imei":  null,
+                        "sim_iccid":  "8957287071600026726",
+                        "sim_otros":  {
+                                          "N.º activo cliente":  null,
+                                          "Probado":  null
+                                      },
+                        "dudas":  "IMEI no presente en el PDF (columna \"IMEI radio\" vacia)",
+                        "num_pdf":  "38"
+                    }
+                ]
+}
