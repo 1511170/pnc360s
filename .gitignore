@@ -1,0 +1,18 @@
+# Credenciales, red y sesiones del panel (nunca versionar)
+.env
+panel/sesion.json
+panel/sesion_agente.json
+panel/captcha.txt
+
+# Dependencias y binarios
+node_modules/
+panel/node_modules/
+apk/*.apk
+
+# Generados en ejecución
+logs/
+panel/capturas/
+progreso.html
+*.tmp
+*.bak
+inventario.csv.bak
