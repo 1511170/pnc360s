@@ -49,7 +49,7 @@ $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($seguro)
 try { $token = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) } finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
 if (-not $token) { throw 'No se ingresó token.' }
 
-$claves = 'GIT_CONFIG_COUNT', 'GIT_CONFIG_KEY_0', 'GIT_CONFIG_VALUE_0', 'GIT_CONFIG_KEY_1', 'GIT_CONFIG_VALUE_1', 'GIT_TERMINAL_PROMPT'
+$claves = 'GIT_CONFIG_COUNT', 'GIT_CONFIG_KEY_0', 'GIT_CONFIG_VALUE_0', 'GIT_TERMINAL_PROMPT'
 try {
   # 3. El repositorio debe existir y ser PRIVADO
   [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -61,11 +61,11 @@ try {
 
   # 4. Push con el token solo en variables de entorno de este proceso: sin remote, sin credenciales guardadas
   $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$token"))
-  $env:GIT_CONFIG_COUNT = '2'
+  # (en PowerShell una variable de entorno vacía se borra: por eso credential.helper va con -c y no por entorno)
+  $env:GIT_CONFIG_COUNT = '1'
   $env:GIT_CONFIG_KEY_0 = 'http.https://github.com/.extraheader'; $env:GIT_CONFIG_VALUE_0 = "AUTHORIZATION: basic $basic"
-  $env:GIT_CONFIG_KEY_1 = 'credential.helper'; $env:GIT_CONFIG_VALUE_1 = ''   # vacío = ningún almacén de credenciales
   $env:GIT_TERMINAL_PROMPT = '0'
-  & $git push $url "$($rama):$($rama)" --tags
+  & $git -c credential.helper= push $url "$($rama):$($rama)" --tags   # helper vacío = ningún almacén de credenciales
   if ($LASTEXITCODE -ne 0) { throw "git push falló (código $LASTEXITCODE). No quedó nada guardado; revisa el token y el repo." }
   Write-Host "Subido: https://github.com/$dueno/$nombre" -ForegroundColor Green
 }
@@ -76,7 +76,7 @@ finally {
 
 # 5. Comprobar que no quedó nada conectado
 $rem = & $git remote
-$cfg = & $git config --show-origin --get-regexp '^(credential|http)\.' 2>$null
+$cfg = & $git config --show-origin --get-regexp '^(credential|http)\.' 2>$null | Where-Object { $_ -notmatch 'mingit/etc/gitconfig' }   # el "manager" de fábrica de MinGit no guarda nada
 if ($rem -or $cfg) { Write-Host "Atención, hay configuración remota/credenciales: $rem $cfg" -ForegroundColor Yellow }
 else { Write-Host 'Comprobado: sin remote y sin credenciales guardadas en este PC.' -ForegroundColor Green }
 
