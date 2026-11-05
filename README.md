@@ -70,6 +70,21 @@ Una sola automatización suelta: `.\paso.ps1 -Serial <s> -Paso Wifi|Apn|Panel|Ap
 | `.claude\skills\` | Skills: `desplegar-radios`, `login-panel`, `estado-radios` |
 | `CLAUDE.md`, `MEMORY.md`, `ESTADO.md` | Contexto, aprendizajes y avance |
 
+## Copia en GitHub (subida puntual, sin dejar nada conectado)
+El repositorio vive en este PC y **no tiene remote**. Para dejar una copia en GitHub se usa `subir_github.ps1`:
+1. En github.com, crear un repositorio **privado y vacío**. Luego crear un *fine-grained token* que venza en 1 día, solo para ese repositorio, con **Contents: Read and write**.
+2. En una ventana normal de PowerShell (el token no se pega en el chat):
+   `powershell -ExecutionPolicy Bypass -File .\subir_github.ps1 -Repo https://github.com/<usuario>/pnc360s`
+3. El script hace esto, en orden:
+   - comprueba que no haya cambios sin commit;
+   - comprueba que `.env`, las sesiones y el APK no estén versionados;
+   - comprueba que el repositorio de GitHub sea **privado** (si es público, no sube nada);
+   - hace el push con el token solo en memoria;
+   - verifica que no quedaron ni remote ni credenciales guardadas.
+4. Borrar el token en GitHub. Con `-QuitarGit` también se borra el git portátil del PC.
+
+Para actualizar la copia más adelante se repite lo mismo con un token nuevo.
+
 ## Pendientes externos
 - **SIM Alai sin servicio**: las líneas no están activas (APN `alai` ya configurado). Al activarlas, reiniciar los radios y comprobar registro.
 - Radio #3: SIM de otro rango (…0034780); verificar que conecte al activar.

@@ -72,6 +72,6 @@ Funcionamiento:
 - `MEMORY.md`: decisiones y aprendizajes.
 
 ## Git
-- Repositorio **solo local** (contiene IMEI/ICCID): no agregar remotos.
+- Repositorio local (contiene IMEI/ICCID): **no agregar remotos ni guardar credenciales**. La única salida es la copia puntual a un repo **privado** de GitHub con `subir_github.ps1`, que corre el usuario con su token. Claude nunca maneja el token.
 - Git portátil: `%USERPROFILE%\mingit\cmd\git.exe` (MinGit 2.47.1, sin admin). Ej.: `& "$env:USERPROFILE\mingit\cmd\git.exe" status`.
 - Commits en español, descriptivos, agrupados por tema; `.env`, sesiones, logs, capturas y el APK están en `.gitignore`.
